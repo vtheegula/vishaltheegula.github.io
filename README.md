@@ -1,4 +1,6 @@
 # vishaltheegula.github.io
-A blog on technology for business.
+Hi, I’m Vishal Theegula. I'm a professional specializing in Data Analytics with a passion for exploring the practical applications of technology.
 
-All opinions and views expressed here are my own and do not represent the opinions of my current or past employers.
+This blog is where I share insights and analysis on how cutting-edge technology like AI and machine learning is reshaping key business functions, with a focus on real-world use cases.
+
+Disclaimer: The views and opinions expressed on this blog are my own and do not reflect the opinions of my current or past employers. These article was prepared with the assistance of a large language model for research purposes.
